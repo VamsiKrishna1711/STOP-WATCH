@@ -1,0 +1,18 @@
+*{
+    background-color: rgb(25, 155, 220);
+}
+#title{
+    text-align: center;
+}
+#time{
+    text-align: center;
+}
+.button{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+button{
+    border-radius: 25px;
+    border-width: 5px;
+}
